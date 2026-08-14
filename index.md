@@ -8,7 +8,7 @@ scripture: Lukas 17,5-6
 summary: "Wir brauchen keinen großen Glauben, sondern einen Glauben an einen großen Gott."
 source: pfarrplaner
 source_id: "196@www.pfarrplaner.de"
-cover: cover.jpg
+cover: wie-ein-senfkorn.jpg
 cover_alt: "Titelbild zur Predigt \"Wie ein Senfkorn\"."
 legacy_id: 196
 events:
